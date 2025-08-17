@@ -1,0 +1,179 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/ru",
+      "permanent": false
+    },
+    {
+      "source": "/index_ru",
+      "destination": "/ru",
+      "permanent": true
+    },
+    {
+      "source": "/index_en",
+      "destination": "/en",
+      "permanent": true
+    },
+    {
+      "source": "/pricing",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/ru/pricing",
+      "destination": "/ru/services",
+      "permanent": true
+    },
+    {
+      "source": "/en/pricing",
+      "destination": "/en/services",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/ru",
+      "destination": "/index_ru.html"
+    },
+    {
+      "source": "/ru/",
+      "destination": "/index_ru.html"
+    },
+    {
+      "source": "/en",
+      "destination": "/index_en.html"
+    },
+    {
+      "source": "/en/",
+      "destination": "/index_en.html"
+    },
+    {
+      "source": "/ru/services",
+      "destination": "/services_ru.html"
+    },
+    {
+      "source": "/ru/services/",
+      "destination": "/services_ru.html"
+    },
+    {
+      "source": "/en/services",
+      "destination": "/services_en.html"
+    },
+    {
+      "source": "/en/services/",
+      "destination": "/services_en.html"
+    },
+    {
+      "source": "/ru/process",
+      "destination": "/process_ru.html"
+    },
+    {
+      "source": "/ru/process/",
+      "destination": "/process_ru.html"
+    },
+    {
+      "source": "/en/process",
+      "destination": "/process_en.html"
+    },
+    {
+      "source": "/en/process/",
+      "destination": "/process_en.html"
+    },
+    {
+      "source": "/ru/about",
+      "destination": "/about_ru.html"
+    },
+    {
+      "source": "/ru/about/",
+      "destination": "/about_ru.html"
+    },
+    {
+      "source": "/en/about",
+      "destination": "/about_en.html"
+    },
+    {
+      "source": "/en/about/",
+      "destination": "/about_en.html"
+    },
+    {
+      "source": "/ru/faq",
+      "destination": "/faq_ru.html"
+    },
+    {
+      "source": "/ru/faq/",
+      "destination": "/faq_ru.html"
+    },
+    {
+      "source": "/en/faq",
+      "destination": "/faq_en.html"
+    },
+    {
+      "source": "/en/faq/",
+      "destination": "/faq_en.html"
+    },
+    {
+      "source": "/ru/contact",
+      "destination": "/contact_ru.html"
+    },
+    {
+      "source": "/ru/contact/",
+      "destination": "/contact_ru.html"
+    },
+    {
+      "source": "/en/contact",
+      "destination": "/contact_en.html"
+    },
+    {
+      "source": "/en/contact/",
+      "destination": "/contact_en.html"
+    },
+    {
+      "source": "/ru/cities",
+      "destination": "/cities_ru.html"
+    },
+    {
+      "source": "/ru/cities/",
+      "destination": "/cities_ru.html"
+    },
+    {
+      "source": "/en/cities",
+      "destination": "/cities_en.html"
+    },
+    {
+      "source": "/en/cities/",
+      "destination": "/cities_en.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/:all*(webp|png|jpg|jpeg|svg|gif)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/:all.css",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000"
+        }
+      ]
+    },
+    {
+      "source": "/(index|services|process|about|faq|contact|cities)_(ru|en).html",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "audit_info": {
+    "date": "16.08.2025",
+    "version": "1.0",
+    "status": "completed",
+    "total_files_scanned": 30
+  },
+  "summary": {
+    "overall_status": "requires_attention",
+    "critical_issues": 28,
+    "important_issues": 3,
+    "minor_issues": 1,
+    "total_contact_links": 84,
+    "valid_links": 56,
+    "problematic_links": 28,
+    "completion_percentage": 85
+  },
+  "contact_links": {
+    "total": 84,
+    "by_type": {
+      "whatsapp": {
+        "count": 28,
+        "status": "all_valid",
+        "expected_url": "https://wa.me/79291735720",
+        "issues": []
+      },
+      "telegram": {
+        "count": 28,
+        "status": "all_valid", 
+        "expected_url": "https://t.me/vivaeurop",
+        "issues": []
+      },
+      "email": {
+        "count": 28,
+        "status": "missing_attributes",
+        "expected_url": "mailto:vivaeuropa.sup@gmail.com",
+        "issues": [
+          {
+            "type": "missing_target_blank",
+            "description": "All email links missing target='_blank' rel='noopener'",
+            "affected_files": [
+              "about_en.html", "about_ru.html", "cities_en.html", "cities_ru.html",
+              "city_barcelona_en.html", "city_barcelona_ru.html", "city_madrid_en.html", 
+              "city_madrid_ru.html", "city_valencia_en.html", "city_valencia_ru.html",
+              "contact_en.html", "contact_ru.html", "faq_en.html", "faq_ru.html",
+              "index_en.html", "index_ru.html", "process_en.html", "process_ru.html",
+              "service_residence_en.html", "service_residence_ru.html", 
+              "service_schengen_en.html", "service_schengen_ru.html",
+              "services_en.html", "services_ru.html"
+            ],
+            "count": 28
+          }
+        ]
+      }
+    }
+  },
+  "js_traps": {
+    "total_found": 1,
+    "issues": [
+      {
+        "file": "app.js",
+        "line": 179,
+        "type": "preventDefault_anchor_links",
+        "description": "preventDefault used for anchor links (not contact links)",
+        "severity": "minor",
+        "code_snippet": "e.preventDefault();"
+      }
+    ]
+  },
+  "hero_sections": {
+    "ru_pages_checked": [
+      {
+        "file": "index_ru.html",
+        "expected_data_page": "home",
+        "has_data_page": false,
+        "has_hero_section": false,
+        "has_preload": false,
+        "background_file": "bg_home.webp",
+        "background_exists": true,
+        "status": "missing_hero"
+      },
+      {
+        "file": "process_ru.html", 
+        "expected_data_page": "process",
+        "has_data_page": false,
+        "has_hero_section": false,
+        "has_preload": false,
+        "background_file": "bg_process.webp",
+        "background_exists": true,
+        "status": "missing_hero"
+      },
+      {
+        "file": "about_ru.html",
+        "expected_data_page": "about", 
+        "has_data_page": false,
+        "has_hero_section": false,
+        "has_preload": false,
+        "background_file": "bg_about.webp",
+        "background_exists": true,
+        "status": "missing_hero"
+      }
+    ],
+    "css_rules": {
+      "found_hero_rules": true,
+      "rules": [
+        "body[data-page=\"home\"] .hero::before",
+        "body[data-page=\"process\"] .hero::before",
+        "body[data-page=\"services\"] .hero::before"
+      ]
+    }
+  },
+  "background_images": {
+    "required_files": ["bg_home.webp", "bg_process.webp", "bg_about.webp"],
+    "found_files": [
+      {"name": "bg_home.webp", "size": "140.98 KB", "status": "exists"},
+      {"name": "bg_process.webp", "size": "122.40 KB", "status": "exists"},
+      {"name": "bg_about.webp", "size": "182.65 KB", "status": "exists"},
+      {"name": "bg_services.webp", "size": "157.19 KB", "status": "extra"},
+      {"name": "bg_cities.webp", "size": "137.46 KB", "status": "extra"},
+      {"name": "bg_contact.webp", "size": "84.59 KB", "status": "extra"},
+      {"name": "bg_faq.webp", "size": "95.71 KB", "status": "extra"},
+      {"name": "bg_cases.webp", "size": "64.89 KB", "status": "extra"},
+      {"name": "bg_pricing.webp", "size": "275.52 KB", "status": "legacy_artifact"}
+    ],
+    "missing_files": [],
+    "all_required_present": true
+  },
+  "currency": {
+    "usd_symbols_found": 0,
+    "euro_before_number_found": 0,
+    "issues": [],
+    "status": "clean"
+  },
+  "forbidden_themes": {
+    "patterns_checked": [
+      "сроки/временные", "собеседования", "NIE", "банки", 
+      "языки-консультации", "калькулятор", "Малага"
+    ],
+    "matches_found": [
+      {
+        "file": "about_ru.html",
+        "line": 64,
+        "pattern": "кейсов",
+        "context": "500+ кейсов — частные лица и семьи",
+        "severity": "acceptable",
+        "reason": "statistics"
+      },
+      {
+        "file": "faq_ru.html",
+        "line": "6,39",
+        "pattern": "Часто",
+        "context": "Часто задаваемые вопросы",
+        "severity": "acceptable", 
+        "reason": "section_name"
+      }
+    ],
+    "critical_violations": 0,
+    "status": "clean"
+  },
+  "pricing_remnants": {
+    "pricing_files_found": 0,
+    "pricing_links_found": 0,
+    "legacy_artifacts": [
+      {
+        "file": "bg_pricing.webp",
+        "type": "background_image",
+        "recommendation": "can_be_deleted"
+      }
+    ],
+    "status": "clean"
+  },
+  "contact_duplicates": {
+    "pages_with_multiple_blocks": [
+      {
+        "file": "contact_en.html",
+        "blocks_count": 2,
+        "status": "acceptable",
+        "reason": "contact_page"
+      },
+      {
+        "file": "contact_ru.html", 
+        "blocks_count": 2,
+        "status": "acceptable",
+        "reason": "contact_page"
+      },
+      {
+        "file": "index_en.html",
+        "blocks_count": 2,
+        "status": "acceptable",
+        "reason": "hero_plus_cta"
+      },
+      {
+        "file": "index_ru.html",
+        "blocks_count": 2,
+        "status": "acceptable",
+        "reason": "hero_plus_cta"
+      }
+    ],
+    "critical_duplicates": 0,
+    "status": "clean"
+  },
+  "artifacts": {
+    "nbsp_euro_found": 0,
+    "empty_href_contact_buttons": 0,
+    "square_symbols_found": 0,
+    "status": "clean"
+  },
+  "recommendations": {
+    "priority_1_critical": [
+      {
+        "task": "Add target='_blank' rel='noopener' to all email links",
+        "affected_files": 24,
+        "affected_links": 28
+      },
+      {
+        "task": "Add hero sections to RU pages",
+        "affected_files": ["index_ru.html", "process_ru.html", "about_ru.html"]
+      },
+      {
+        "task": "Add data-page attributes to RU pages",
+        "affected_files": ["index_ru.html", "process_ru.html", "about_ru.html"]
+      }
+    ],
+    "priority_2_low": [
+      {
+        "task": "Remove bg_pricing.webp legacy file",
+        "affected_files": 1
+      },
+      {
+        "task": "Review preventDefault for anchor links in app.js",
+        "affected_files": 1
+      }
+    ]
+  },
+  "files_summary": [
+    {
+      "file": "HTML files (24 total)",
+      "issues": ["Email links missing target='_blank'"],
+      "count": 28
+    },
+    {
+      "file": "index_ru.html",
+      "issues": ["Missing hero section"],
+      "count": 1
+    },
+    {
+      "file": "process_ru.html", 
+      "issues": ["Missing hero section"],
+      "count": 1
+    },
+    {
+      "file": "about_ru.html",
+      "issues": ["Missing hero section"], 
+      "count": 1
+    },
+    {
+      "file": "app.js",
+      "issues": ["preventDefault for anchor links"],
+      "count": 1
+    }
+  ]
+}

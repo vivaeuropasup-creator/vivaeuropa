@@ -1,0 +1,110 @@
+# Аудит логических несостыковок (RU)
+
+## Совпадения по RU-паттернам:
+- about_ru.html:64:                      <li><strong>500+ кейсов</strong> — частные лица и семьи</li>
+- city_barcelona_en.html:58:            <li>Convenient submission offices</li>
+- city_madrid_en.html:38:      <p class="hero-subtitle">Spain's capital: business center, culture, and convenient infrastructure</p>
+- city_madrid_en.html:58:            <li>Convenient submission offices</li>
+- city_valencia_en.html:58:            <li>Convenient submission offices</li>
+- contact_en.html:40:                <p class="hero-subtitle">Contact us in a convenient way to get a free consultation on obtaining residence permit in Spain</p>
+- contact_en.html:64:                        <p>Convenient messaging with the ability to send documents and photos.</p>
+- contact_en.html:177:                            <p>Video call via WhatsApp, Telegram, or Zoom. Convenient for initial acquaintance.</p>
+- contact_en.html:224:                <p>Choose a convenient contact method and get a personal residence permit plan</p>
+- contact_ru.html:108:                            <li>Парковка: платная зона, 2 €/час</li>
+- contact_ru.html:111:                        <h4>🕐 Часы работы:</h4>
+- contact_ru.html:113:                            <li>Понедельник - Пятница: 9:00 - 18:00</li>
+- faq_ru.html:6:    <title>FAQ - Часто задаваемые вопросы - VivaEuropa</title>
+- faq_ru.html:7:    <meta name="description" content="Ответы на частые вопросы о получении ВНЖ в Испании. Документы, процесс, стоимость. Профессиональные консультации VivaEuropa.">
+- faq_ru.html:39:                <h1>Часто задаваемые вопросы</h1>
+- faq_ru.html:135:                            <li>Медицинская справка от испанского врача</li>
+- faq_ru.html:138:                            <li>Переводы всех документов на испанский язык</li>
+- faq_ru.html:149:                            <li>После апостиля документ переводится на испанский</li>
+- faq_ru.html:161:                            <li><strong>Банковские справки:</strong> должны быть актуальными</li>
+- faq_ru.html:245:                        <h4>Нужно ли знать испанский язык?</h4>
+- faq_ru.html:247:                        <p>Вы можете спокойно получить ВНЖ, не изучая испанский заранее.</p>
+- faq_ru.html:269:                            <li><strong>Нерезиденты:</strong> налог только с испанских доходов</li>
+- index_ru.html:95:                        <p>Собираем и оформляем все необходимые документы, переводим на испанский язык, получаем апостили.</p>
+- index_ru.html:105:                        <p>Получаем готовый ВНЖ, помогаем с оформлением NIE и другими вопросами адаптации.</p>
+- index_ru.html:186:                <h2>Частые вопросы</h2>
+- index_ru.html:190:                        <h4>Нужно ли знать испанский язык?</h4>
+- process_ru.html:61:                        <p>Сбор всех необходимых справок, переводы на испанский язык, апостилирование документов и их правильное оформление.</p>
+- process_ru.html:125:                                <li>Переводы документов на испанский язык</li>
+- process_ru.html:136:                                <li>Переводы на испанский язык</li>
+
+## Совпадения по EN-паттернам:
+- about_en.html:42:                <div class="hero-disclaimer">Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</div>
+- about_en.html:152:                <p>&copy; 2024 VivaEuropa. All rights reserved. Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</p>
+- cases_en.html:42:                <div class="hero-disclaimer">Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</div>
+- cases_en.html:63:                          <li>Contract aligned in 10 days</li>
+- cases_en.html:72:                          <li>Target object due diligence — 7 days</li>
+- cases_en.html:73:                          <li>Submission within 48 hours after collection</li>
+- cases_en.html:143:                <p>&copy; 2024 VivaEuropa. All rights reserved. Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</p>
+- cities_en.html:6:    <title>Spanish Cities for Living - VivaEuropa</title>
+- cities_en.html:7:    <meta name="description" content="Best Spanish cities for residence permit and living. Madrid, Barcelona, Valencia. Comparison, features, advantages.">
+- cities_en.html:38:                <h1>Spanish Cities for Living</h1>
+- cities_en.html:41:                <div class="hero-proof">We work in all major Spanish cities</div>
+- cities_en.html:42:                <div class="hero-disclaimer">Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</div>
+- cities_en.html:187:                <p>&copy; 2024 VivaEuropa. All rights reserved. Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</p>
+- city_barcelona_en.html:39:      <div class="hero-disclaimer">Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</div>
+- city_barcelona_en.html:58:            <li>Convenient submission offices</li>
+- city_barcelona_en.html:85:      <p>&copy; 2024 VivaEuropa. All rights reserved. Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</p>
+- city_madrid_en.html:38:      <p class="hero-subtitle">Spain's capital: business center, culture, and convenient infrastructure</p>
+- city_madrid_en.html:39:      <div class="hero-disclaimer">Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</div>
+- city_madrid_en.html:58:            <li>Convenient submission offices</li>
+- city_madrid_en.html:85:      <p>&copy; 2024 VivaEuropa. All rights reserved. Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</p>
+- city_valencia_en.html:39:      <div class="hero-disclaimer">Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</div>
+- city_valencia_en.html:58:            <li>Convenient submission offices</li>
+- city_valencia_en.html:85:      <p>&copy; 2024 VivaEuropa. All rights reserved. Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</p>
+- contact_en.html:40:                <p class="hero-subtitle">Contact us in a convenient way to get a free consultation on obtaining residence permit in Spain</p>
+- contact_en.html:58:                            We accept messages in Russian, English, and Spanish
+- contact_en.html:64:                        <p>Convenient messaging with the ability to send documents and photos.</p>
+- contact_en.html:111:                        <h4>🕐 Working hours:</h4>
+- contact_en.html:177:                            <p>Video call via WhatsApp, Telegram, or Zoom. Convenient for initial acquaintance.</p>
+- contact_en.html:224:                <p>Choose a convenient contact method and get a personal residence permit plan</p>
+- contact_en.html:283:                <p>&copy; 2024 VivaEuropa. All rights reserved. Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</p>
+- faq_en.html:7:    <meta name="description" content="Answers to frequent questions about obtaining residence permit in Spain. Timeframes, documents, process, cost. Professional consultations by VivaEuropa.">
+- faq_en.html:43:                <div class="hero-disclaimer">Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</div>
+- faq_en.html:54:                        <h3>⏱️ Timeframes and Process</h3>
+- faq_en.html:80:                <h2>⏱️ Timeframes and Process</h2>
+- faq_en.html:90:                            <li>Proper document preparation from the first time</li>
+- faq_en.html:100:                            <li><strong>2-4 months:</strong> Main application review</li>
+- faq_en.html:132:                            <li>Medical certificate from Spanish doctor</li>
+- faq_en.html:135:                            <li>Translations of all documents into Spanish</li>
+- faq_en.html:146:                            <li>After apostille, document is translated into Spanish</li>
+- faq_en.html:156:                            <li><strong>Criminal record certificate:</strong> 3 months from issue date</li>
+- faq_en.html:157:                            <li><strong>Medical certificate:</strong> 3 months</li>
+- faq_en.html:240:                        <h4>Do I need to know Spanish?</h4>
+- faq_en.html:269:                            <li><strong>Non-residents:</strong> tax only on Spanish income</li>
+- faq_en.html:353:                <p>&copy; 2024 VivaEuropa. All rights reserved. Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</p>
+- index_en.html:40:                <p class="hero-subtitle">We deliver the Spanish residence card end‑to‑end. Timelines under control, documents error‑free, personal accompaniment.</p>
+- index_en.html:43:                <div class="hero-disclaimer">Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</div>
+- index_en.html:69:                        <h3>Timelines under control</h3>
+- index_en.html:95:                        <p>We collect and prepare all necessary documents, translate them into Spanish, and obtain apostilles.</p>
+- index_en.html:163:                            <li>Interview accompaniment</li>
+- index_en.html:194:                        <h4>Do I need to know Spanish?</h4>
+- index_en.html:272:                <p>&copy; 2024 VivaEuropa. All rights reserved. Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</p>
+- privacy_en.html:79:                        <li>Spanish government authorities (for residence permit processing)</li>
+- privacy_en.html:179:                <p>&copy; 2024 VivaEuropa. All rights reserved. Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</p>
+- process_en.html:43:                <div class="hero-disclaimer">Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</div>
+- process_en.html:60:                        <p>Collection of all necessary certificates, Spanish translations, document apostilling, and proper formatting.</p>
+- process_en.html:122:                                <li>Document translations into Spanish</li>
+- process_en.html:133:                                <li>Spanish translations</li>
+- process_en.html:156:                                <li>Interview accompaniment</li>
+- process_en.html:188:                                <li>Bank account opening assistance</li>
+- process_en.html:190:                                <li>First months residence support</li>
+- process_en.html:211:        <!-- Timeline Section -->
+- process_en.html:357:                <p>&copy; 2024 VivaEuropa. All rights reserved. Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</p>
+- service_residence_en.html:39:      <div class="hero-disclaimer">Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</div>
+- service_residence_en.html:62:          <h3>Timelines and stages</h3>
+- service_residence_en.html:94:      <p>&copy; 2024 VivaEuropa. All rights reserved. Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</p>
+- service_schengen_en.html:97:      <p>&copy; 2024 VivaEuropa. All rights reserved. Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</p>
+- services_en.html:41:      <div class="hero-disclaimer">Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</div>
+- services_en.html:103:      <p>&copy; 2024 VivaEuropa. All rights reserved. Statistics based on actual cases in 2024–2025. The final decision is made by the Spanish immigration authority.</p>
+- terms_en.html:46:                    <p>We do not guarantee 100% residence permit approval, as final decisions are made by Spanish government authorities.</p>
+
+## Прочее:
+- Проверить дубли контента Services vs удалённой Pricing (карточки и стоимости — ОК, отдельной страницы нет)
+- Проверить пустые блоки после вырезания сроков — если встречается пустой <p> или <li>, удалить в следующей итерации
+
+## Сводка:
+- Критичные остатки: см. список выше (если пусто — критичных нет).

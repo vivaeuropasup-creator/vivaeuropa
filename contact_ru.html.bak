@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контакты - VivaEuropa</title>
+    <meta name="description" content="Свяжитесь с VivaEuropa для получения консультации по ВНЖ в Испании. WhatsApp, Telegram, Email. Бесплатная первичная консультация.">
+    <link rel="alternate" hreflang="en" href="contact_en.html">
+    <link rel="alternate" hreflang="ru" href="contact_ru.html">
+    <link rel="preload" href="bg_contact.webp" as="image">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="contact">
+    <header class="header">
+        <nav class="nav">
+            <a href="index_ru.html" class="logo">VivaEuropa</a><button class="mobile-menu-toggle" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+            <ul class="nav-menu">
+                <li><a href="index_ru.html" class="nav-link">Главная</a></li>
+                <li><a href="services_ru.html" class="nav-link">Услуги</a></li>
+                <li><a href="process_ru.html" class="nav-link">Процесс</a></li>
+                <li><a href="cities_ru.html" class="nav-link">Города</a></li>
+                
+                
+                <li><a href="about_ru.html" class="nav-link">О нас</a></li>
+                <li><a href="contact_ru.html" class="nav-link active">Контакты</a></li>
+                <li><a href="faq_ru.html" class="nav-link">FAQ</a></li>
+            </ul>
+            <div class="lang-switch">
+                <a href="contact_ru.html" class="lang-btn active">RU</a>
+                <a href="contact_en.html" class="lang-btn">EN</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero section-lg">
+            <div class="container">
+                <h1>Контакты</h1>
+                <p class="hero-subtitle">Свяжитесь с нами удобным способом для получения консультации по получению ВНЖ в Испании</p>
+                
+            </div>
+        </section>
+
+        <!-- Contact Methods Section -->
+        <section class="section">
+            <div class="container">
+                <h2>Способы связи</h2>
+                
+                <div class="grid grid-3" style="margin-top: 3rem;">
+                    <div class="card">
+                        <h3>WhatsApp</h3>
+                        <div style="margin: 2rem 0;">
+                            <div style="font-size: 1.2rem; color: var(--accent-gold); font-weight: 600;">+34 XXX XXX XXX</div>
+                        </div>
+                        <a href="#" class="cta-btn whatsapp" data-cta="whatsapp">📱 Написать в WhatsApp</a>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 1rem;">
+                            Поддержка на русском языке
+                        </p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>Telegram</h3>
+                        <p>Удобная переписка с возможностью отправки документов и фотографий.</p>
+                        <div style="margin: 2rem 0;">
+                            <div style="font-size: 1.2rem; color: var(--accent-gold); font-weight: 600;">@vivaeuropa</div>
+                        </div>
+                        <a href="#" class="cta-btn telegram" data-cta="telegram">✈️ Написать в Telegram</a>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 1rem;">
+                            Безопасная передача документов и быстрые ответы
+                        </p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>Email</h3>
+                        <p>Для официальной переписки и отправки больших объемов документов.</p>
+                        <div style="margin: 2rem 0;">
+                            <div style="font-size: 1.2rem; color: var(--accent-gold); font-weight: 600;">contact@vivaeuropa.es</div>
+                        </div>
+                        <a href="#" class="cta-btn email" data-cta="email">📧 Отправить Email</a>
+                        <p style="font-size: 0.9rem; color: var(--text-muted); margin-top: 1rem;">
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Consultation Information -->
+        <section class="section">
+            <div class="container">
+                <h2>Бесплатная консультация</h2>
+                
+                <div class="grid grid-2" style="margin-top: 3rem;">
+                    <div>
+                        <h3>Что входит в консультацию:</h3>
+                        <ul class="features-list">
+                            <li>Анализ вашей ситуации</li>
+                            <li>Определение оптимального типа ВНЖ</li>
+                            <li>Оценка сложности вашего случая</li>
+                            <li>Понятный план получения</li>
+                            <li>Расчет стоимости услуг</li>
+                            <li>Ответы на все ваши вопросы</li>
+                        </ul>
+                        
+                        <div style="background-color: var(--bg-accent); padding: 1.5rem; border-radius: 8px; margin-top: 2rem;">
+                            <h4>💡 Подготовьтесь к консультации:</h4>
+                            <ul class="features-list">
+                                <li>Подготовьте вопросы заранее</li>
+                                <li>Имейте при себе основные документы</li>
+                                <li>Подумайте о целях переезда</li>
+                                <li>Определитесь с предпочтениями по городам</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3>Форматы консультаций:</h3>
+                        
+                        <div class="card" style="margin-bottom: 1.5rem;">
+                            <h4>Онлайн</h4>
+                            <p>Видеозвонок через WhatsApp, Telegram или Zoom. Удобно для первичного знакомства.</p>
+                            <div style="color: var(--accent-gold); font-weight: 600;">Бесплатно</div>
+                        </div>
+                        
+                        <div class="card" style="margin-bottom: 1.5rem;">
+                            <h4>🏢 В офисе</h4>
+                            <p>Личная встреча в нашем офисе в Мадриде. Возможность детально изучить документы.</p>
+                            <div style="color: var(--accent-gold); font-weight: 600;">Бесплатно</div>
+                        </div>
+                        
+                        <div class="card">
+                            <h4>📞 По телефону</h4>
+                            <p>Телефонная консультация для быстрых вопросов и уточнений.</p>
+                            <div style="color: var(--accent-gold); font-weight: 600;">Бесплатно</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Quick -->
+        <section class="section" style="background-color: var(--bg-secondary);">
+            <div class="container">
+                <h2>Быстрые ответы</h2>
+                
+                <div class="grid grid-2" style="margin-top: 3rem;">
+                    <div class="card">
+                        <h4>Сколько стоит консультация?</h4>
+                        <p>Бесплатно. Полная консультация для потенциальных клиентов всегда бесплатна.</p>
+                    </div>
+                    <div class="card">
+                        <h4>Нужно ли приезжать в Испанию для консультации?</h4>
+                        <p>Нет, первичную консультацию можно получить онлайн. Личное присутствие потребуется только на этапе подачи документов.</p>
+                        <p>Знание языка не требуется — всё оформим за вас.</p>
+                    </div>
+                </div>
+                
+                <div style="text-align: center; margin-top: 3rem;">
+                    <a href="faq_ru.html" class="btn">Все вопросы и ответы</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta-section">
+            <div class="container">
+                <h2>Готовы получить консультацию?</h2>
+                <p>Выберите удобный способ связи и получите персональный план получения ВНЖ</p>
+                
+                <div class="cta-buttons">
+                    <a href="#" class="cta-btn whatsapp" data-cta="whatsapp">📱 Написать в WhatsApp</a>
+                    <a href="#" class="cta-btn telegram" data-cta="telegram">✈️ Написать в Telegram</a>
+                    <a href="#" class="cta-btn email" data-cta="email">📧 Отправить Email</a>
+                </div>
+                
+                <div style="margin-top: 2rem; font-size: 0.9rem; color: var(--text-muted);">
+                    <p>Бесплатная консультация  • Поддержка на русском языке</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Услуги</h4>
+                    <ul class="footer-links">
+                        <li><a href="services_ru.html">Услуги</a></li>
+                        <li><a href="process_ru.html">Процесс работы</a></li>
+                        
+                        
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Города</h4>
+                    <ul class="footer-links">
+                        <li><a href="city_madrid_ru.html">Мадрид</a></li>
+                        <li><a href="city_barcelona_ru.html">Барселона</a></li>
+                        <li><a href="city_valencia_ru.html">Валенсия</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Информация</h4>
+                    <ul class="footer-links">
+                        <li><a href="about_ru.html">О нас</a></li>
+                        <li><a href="contact_ru.html">Контакты</a></li>
+                        <li><a href="faq_ru.html">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Правовая информация</h4>
+                    <ul class="footer-links">
+                        <li><a href="privacy_ru.html">Политика конфиденциальности</a></li>
+                        <li><a href="terms_ru.html">Условия использования</a></li>
+                        <li><a href="cookies_ru.html">Политика cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 VivaEuropa. Все права защищены. Статистика основана на реальных обращениях 2024–2025. Решение принимает орган по делам иностранцев Испании.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
